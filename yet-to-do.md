@@ -14,8 +14,8 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Fetching Channels 🟢
   - Modifying Channels
   - Delete/Closing Channels
-  - Get Channel Messages
-  - Get Channel Message
+  - Get Channel Messages 🟢
+  - Get Channel Message 🟢
   - Create Channel Message 🟢
   - Crosspost Message 
   - Create Reaction
@@ -26,7 +26,7 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Delete All Reactions for Emoji
   - Edit Message
   - Delete Message
-  - Bulk Delete Messages
+  - Bulk Delete Messages 🟢
   - Edit Channel Permissions
   - Get Channel Invites
   - Create Channel Invites
