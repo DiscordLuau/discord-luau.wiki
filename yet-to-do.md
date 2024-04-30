@@ -48,6 +48,7 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - List Public Archived Threads
   - List Private Archived Threads
   - List Joined Private Archived Threads
+- Channel Overwrites
 
 - Guilds
   - Create Guild
