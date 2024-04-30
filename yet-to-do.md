@@ -12,8 +12,8 @@ Hey, just a list of things I want to also add in, and things we may not currentl
 
 - Channels
   - Fetching Channels 🟢
-  - Modifying Channels
-  - Delete/Closing Channels
+  - Modifying Channels 🟡
+  - Delete/Closing Channels 🟡
   - Get Channel Messages 🟢
   - Get Channel Message 🟢
   - Create Channel Message 🟢
@@ -24,18 +24,18 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Get Reactions
   - Delete All Reactions
   - Delete All Reactions for Emoji
-  - Edit Message
-  - Delete Message
+  - Edit Message 🟡
+  - Delete Message 🟡
   - Bulk Delete Messages 🟢
-  - Edit Channel Permissions
+  - Edit Channel Permissions 
   - Get Channel Invites
   - Create Channel Invites
   - Delete Channel Permission
   - Follow Announcement Channel
-  - Trigger Typing Indicator
-  - Get Pinned Messages
-  - Pin Message
-  - Unpin Message
+  - Trigger Typing Indicator 🟡
+  - Get Pinned Messages 🟡
+  - Pin Message 🟡
+  - Unpin Message 🟡
   - Start Thread from Message
   - Start Thread w/o Message
   - Start Thread in Forum or Media Channel
@@ -48,7 +48,7 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - List Public Archived Threads
   - List Private Archived Threads
   - List Joined Private Archived Threads
-- Channel Overwrites
+  - Channel Overwrites
 
 - Guilds
   - Create Guild
@@ -99,3 +99,8 @@ Hey, just a list of things I want to also add in, and things we may not currentl
 ---
 
 Generally, once these APIs have been implemented, stuff like Roles, Members, Users etc will just call back to the methods on these objects~!
+
+Status:
+
+🟢 - tested & works!
+🟡 - implemented, i've however not tested this yet.
