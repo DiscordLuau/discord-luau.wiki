@@ -1,7 +1,7 @@
 Hey, just a list of things I want to also add in, and things we may not currently support;
 
 - Audit Log
-  - Fetching the audit log for a guild
+  - Fetching the audit log for a guild 🟡
 
 - Auto Moderation
   - Listing moderation rules
