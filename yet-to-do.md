@@ -29,8 +29,8 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Bulk Delete Messages 🟢
   - Edit Channel Permissions 
   - Get Channel Invites
-  - Create Channel Invites
-  - Delete Channel Permission
+  - Create Channel Invites 🟡
+  - Delete Channel Permission 🟡
   - Follow Announcement Channel
   - Trigger Typing Indicator 🟡
   - Get Pinned Messages 🟡
