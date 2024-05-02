@@ -18,12 +18,12 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Get Channel Message 🟢
   - Create Channel Message 🟢
   - Crosspost Message 
-  - Create Reaction
-  - Delete Own Reaction
-  - Delete User Reaction
-  - Get Reactions
-  - Delete All Reactions
-  - Delete All Reactions for Emoji
+  - Create Reaction 🟡
+  - Delete Own Reaction 🟡
+  - Delete User Reaction 🟡
+  - Get Reactions 🟡
+  - Delete All Reactions 🟡
+  - Delete All Reactions for Emoji 🟡
   - Edit Message 🟡
   - Delete Message 🟡
   - Bulk Delete Messages 🟢
