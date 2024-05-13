@@ -52,17 +52,17 @@ Hey, just a list of things I want to also add in, and things we may not currentl
 
 - Guilds
   - Create Guild
-  - Get Guild
+  - Get Guild 🟢
   - Get Guild Preview
-  - Modify Guild
-  - Delete Guild
-  - Get Guild Channels
-  - Create Guild Channel
-  - Modify Guild Channel Positions
+  - Modify Guild 🟡
+  - Delete Guild 🟡
+  - Get Guild Channels 🟡
+  - Create Guild Channel 
+  - Modify Guild Channel Positions 🟡
   - List Active Guild Threads
-  - Get Guild Member
-  - List Guild Members
-  - Search Guild Members
+  - Get Guild Member 🟡
+  - List Guild Members 🟡
+  - Search Guild Members 🟡
   - Add Guild Member
   - Modify Guild Member
   - Modify Current Member
