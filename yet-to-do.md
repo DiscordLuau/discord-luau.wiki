@@ -64,15 +64,15 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - List Guild Members 🟡
   - Search Guild Members 🟡
   - Add Guild Member
-  - Modify Guild Member
+  - Modify Guild Member 🟡
   - Modify Current Member
   - Modify Current User Nickname
-  - Add Guild Member Role
-  - Remove Guild Member Role
-  - Remove Guild Member
+  - Add Guild Member Role 🟡
+  - Remove Guild Member Role 🟡
+  - Remove Guild Member 🟡
   - Get Guild Bans
   - Get Guild Ban
-  - Create Guild Ban
+  - Create Guild Ban 🟡
   - Remove Guild Ban
   - Bulk Guild Ban 
   - Get Guild Roles
