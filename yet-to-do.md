@@ -4,11 +4,11 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Fetching the audit log for a guild 🟡
 
 - Auto Moderation
-  - Listing moderation rules
-  - Getting moderation rules
-  - Creating moderation rules
-  - Modifying moderation rules
-  - Deleting moderation rules
+  - Listing moderation rules 🟡
+  - Getting moderation rules 🟡
+  - Creating moderation rules 🟡
+  - Modifying moderation rules 🟡
+  - Deleting moderation rules 🟡
 
 - Channels
   - Fetching Channels 🟢
