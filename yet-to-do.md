@@ -39,12 +39,12 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Start Thread from Message
   - Start Thread w/o Message
   - Start Thread in Forum or Media Channel
-  - Join Thread
-  - Add Thread Member
-  - Leave Thread
-  - Remove Thread Member
+  - Join Thread  🟡
+  - Add Thread Member  🟡
+  - Leave Thread  🟡
+  - Remove Thread Member  🟡
   - Get Thread Member
-  - List Thread Members
+  - List Thread Members  🟡
   - List Public Archived Threads
   - List Private Archived Threads
   - List Joined Private Archived Threads
