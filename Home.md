@@ -6,7 +6,9 @@ A Luau discord API wrapper, built to be ran through the [Lune](https://lune-org.
 
 ## Documentation
 
-Documentation is still yet to be developed, but when I do get around to implementing docs, i'll be using [Moonwave](https://eryn.io/moonwave/) to build things into Markdown files, at which i'll build a static site using some docs site generator such as Next.JS..
+Documentation does exist, however, it's not complete or anywhere close to what the final form of this documentation will look like.
+
+- https://discord-luau-docs.deno.dev
 
 ## Installation
 
