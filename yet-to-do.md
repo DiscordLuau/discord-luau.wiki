@@ -17,7 +17,7 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Get Channel Messages 🟢
   - Get Channel Message 🟢
   - Create Channel Message 🟢
-  - Crosspost Message 
+  - Crosspost Message 🟡
   - Create Reaction 🟡
   - Delete Own Reaction 🟡
   - Delete User Reaction 🟡
@@ -27,24 +27,24 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Edit Message 🟡
   - Delete Message 🟡
   - Bulk Delete Messages 🟢
-  - Edit Channel Permissions 
-  - Get Channel Invites
+  - Edit Channel Permissions 🟡
+  - Get Channel Invites🟡
   - Create Channel Invites 🟡
   - Delete Channel Permission 🟡
-  - Follow Announcement Channel
+  - Follow Announcement Channel 🟡
   - Trigger Typing Indicator 🟡
   - Get Pinned Messages 🟡
   - Pin Message 🟡
   - Unpin Message 🟡
-  - Start Thread from Message
-  - Start Thread w/o Message
+  - Start Thread from Message 🟡
+  - Start Thread w/o Message 🟡
   - Start Thread in Forum or Media Channel
-  - Join Thread  🟡
-  - Add Thread Member  🟡
-  - Leave Thread  🟡
-  - Remove Thread Member  🟡
-  - Get Thread Member
-  - List Thread Members  🟡
+  - Join Thread 🟡
+  - Add Thread Member 🟡
+  - Leave Thread 🟡
+  - Remove Thread Member 🟡
+  - Get Thread Member 🔴
+  - List Thread Members 🟡
   - List Public Archived Threads
   - List Private Archived Threads
   - List Joined Private Archived Threads
