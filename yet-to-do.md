@@ -38,7 +38,7 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Unpin Message 🟡
   - Start Thread from Message 🟡
   - Start Thread w/o Message 🟡
-  - Start Thread in Forum or Media Channel
+  - Start Thread in Forum or Media Channel 🟡
   - Join Thread 🟡
   - Add Thread Member 🟡
   - Leave Thread 🟡
