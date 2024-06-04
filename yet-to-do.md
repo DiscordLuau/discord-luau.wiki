@@ -43,12 +43,12 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Add Thread Member 🟡
   - Leave Thread 🟡
   - Remove Thread Member 🟡
-  - Get Thread Member 🔴
+  - Get Thread Member 🟡
   - List Thread Members 🟡
-  - List Public Archived Threads
-  - List Private Archived Threads
-  - List Joined Private Archived Threads
-  - Channel Overwrites
+  - List Public Archived Threads 🟡
+  - List Private Archived Threads 🟡
+  - List Joined Private Archived Threads 🟡
+  - Channel Overwrites 🟡
 
 - Guilds
   - Create Guild
