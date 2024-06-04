@@ -12,7 +12,7 @@ Hey, just a list of things I want to also add in, and things we may not currentl
 
 - Channels
   - Fetching Channels 🟢
-  - Modifying Channels 🟡
+  - Modifying Channels 🟢
   - Delete/Closing Channels 🟡
   - Get Channel Messages 🟢
   - Get Channel Message 🟢
