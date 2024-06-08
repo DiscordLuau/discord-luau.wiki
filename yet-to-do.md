@@ -51,22 +51,22 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Channel Overwrites 🟡
 
 - Guilds
-  - Create Guild
+  - Create Guild 🟡
   - Get Guild 🟢
-  - Get Guild Preview
+  - Get Guild Preview 🟡
   - Modify Guild 🟡
   - Delete Guild 🟡
   - Get Guild Channels 🟡
-  - Create Guild Channel 
+  - Create Guild Channel 🟡
   - Modify Guild Channel Positions 🟡
-  - List Active Guild Threads
+  - List Active Guild Threads 🟡
   - Get Guild Member 🟡
   - List Guild Members 🟡
   - Search Guild Members 🟡
-  - Add Guild Member
+  - Add Guild Member 🟡
   - Modify Guild Member 🟡
-  - Modify Current Member
-  - Modify Current User Nickname
+  - Modify Current Member 🟡
+  - Modify Current User Nickname 🔴
   - Add Guild Member Role 🟡
   - Remove Guild Member Role 🟡
   - Remove Guild Member 🟡
