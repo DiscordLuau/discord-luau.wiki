@@ -79,9 +79,9 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Create Guild Role 🟡
   - Modify Guild Role Positions 🟡
   - Modify Guild Role 🟡
-  - Modify Guild MFA Level
+  - Modify Guild MFA Level 🟡
   - Delete Guild Role 🟡
-  - Get Guild Prune Count
+  - Get Guild Prune Count 🟡
   - Begin Guild Prune
   - Get Guild Voice Regions
   - Get Guild Invites
