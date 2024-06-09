@@ -82,12 +82,12 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Modify Guild MFA Level 🟡
   - Delete Guild Role 🟡
   - Get Guild Prune Count 🟡
-  - Begin Guild Prune
-  - Get Guild Voice Regions
-  - Get Guild Invites
-  - Get Guild Integrations
-  - Get Guild Widget Settings
-  - Modify Guild Widget
+  - Begin Guild Prune 🟡
+  - Get Guild Voice Regions 🟡
+  - Get Guild Invites 🟡
+  - Get Guild Integrations 🟡
+  - Get Guild Widget Settings 🟡
+  - Modify Guild Widget 🟡
   - Get Guild Widget
   - Get Guild Vanity URL
   - Get Guild Widget Image
