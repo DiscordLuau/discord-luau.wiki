@@ -70,17 +70,17 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Add Guild Member Role 🟡
   - Remove Guild Member Role 🟡
   - Remove Guild Member 🟡
-  - Get Guild Bans
-  - Get Guild Ban
+  - Get Guild Bans 🟡
+  - Get Guild Ban 🟡
   - Create Guild Ban 🟡
-  - Remove Guild Ban
-  - Bulk Guild Ban 
-  - Get Guild Roles
-  - Create Guild Role
-  - Modify Guild Role Positions
-  - Modify Guild Role
+  - Remove Guild Ban 🟡
+  - Bulk Guild Ban 🟡
+  - Get Guild Roles 🟡
+  - Create Guild Role 🟡
+  - Modify Guild Role Positions 🟡
+  - Modify Guild Role 🟡
   - Modify Guild MFA Level
-  - Delete Guild Role
+  - Delete Guild Role 🟡
   - Get Guild Prune Count
   - Begin Guild Prune
   - Get Guild Voice Regions
