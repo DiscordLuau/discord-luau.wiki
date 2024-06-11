@@ -88,13 +88,13 @@ Hey, just a list of things I want to also add in, and things we may not currentl
   - Get Guild Integrations 🟡
   - Get Guild Widget Settings 🟡
   - Modify Guild Widget 🟡
-  - Get Guild Widget
-  - Get Guild Vanity URL
-  - Get Guild Widget Image
-  - Get Guild Welcome Screen
-  - Modify Guild Welcome Screen
-  - Get Guild Onboarding
-  - Modify Guild Onboarding
+  - Get Guild Widget 
+  - Get Guild Vanity URL 🟡
+  - Get Guild Widget Image 🟡
+  - Get Guild Welcome Screen 🟡
+  - Modify Guild Welcome Screen 🟡
+  - Get Guild Onboarding 🟡
+  - Modify Guild Onboarding 🟡
 
 ---
 
