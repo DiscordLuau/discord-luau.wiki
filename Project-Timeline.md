@@ -10,6 +10,8 @@ A simple timeline because I need to have a single source of truth for what i'm c
 - API pass on the various methods the `Channel` class should contain, implementation of said methods too.
 - API pass on the various methods the `Client` class should contain, implementation of said methods too.
 
+- Implementation of discord ratelimiting
+
 - Adoption of versioned code!
   - This will require any changes I make to be implemented through Pull Requests, with accurate descriptions and commits to back up what I have been working on.
   - Allow others outside the project to take advantage of the tool!
