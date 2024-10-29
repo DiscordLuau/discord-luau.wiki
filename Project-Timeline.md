@@ -17,6 +17,7 @@ A simple timeline because I need to have a single source of truth for what i'm c
 
 ## Tech Debt
 - Need to implement fully, and correct tests for the builders currently implemented.
+- Need to do a pass on the documentation; how do we improve documentation & how does it play with the existing documentation.
 
 ## Out of scope
 - An interactions framework.
