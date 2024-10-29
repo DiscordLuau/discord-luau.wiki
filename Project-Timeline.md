@@ -3,14 +3,20 @@ A simple timeline because I need to have a single source of truth for what i'm c
 
 ## To-Do
 - API pass on the various methods the `Guild` class should contain, implementation of said methods too.
-- API pass on the various methods the `Guild` class should contain, implementation of said methods too.
-- API pass on the various methods the `Guild` class should contain, implementation of said methods too.
-- API pass on the various methods the `Guild` class should contain, implementation of said methods too.
+- API pass on the various methods the `Member` class should contain, implementation of said methods too.
+- API pass on the various methods the `Role` class should contain, implementation of said methods too.
+- API pass on the various methods the `Message` class should contain, implementation of said methods too.
+- API pass on the various methods the `Thread` class should contain, implementation of said methods too.
+- API pass on the various methods the `Channel` class should contain, implementation of said methods too.
+- API pass on the various methods the `Client` class should contain, implementation of said methods too.
 
 - Adoption of versioned code!
   - This will require any changes I make to be implemented through Pull Requests, with accurate descriptions and commits to back up what I have been working on.
   - Allow others outside the project to take advantage of the tool!
   - Take advantage of git tags :heart: 
 
-## out of scope
+## Tech Debt
+- Need to implement fully, and correct tests for the builders currently implemented.
+
+## Out of scope
 - An interactions framework.
