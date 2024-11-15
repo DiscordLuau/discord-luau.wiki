@@ -12,6 +12,7 @@ A simple timeline because I need to have a single source of truth for what i'm c
 
 - Implementation of discord ratelimiting
 
+- Adoption of bundling code!
 - Adoption of versioned code!
   - This will require any changes I make to be implemented through Pull Requests, with accurate descriptions and commits to back up what I have been working on.
   - Allow others outside the project to take advantage of the tool!
