@@ -2,7 +2,7 @@
 A simple timeline because I need to have a single source of truth for what i'm currently working on, what i'll be working on next, and how far away from v3 of discord-luau being at feature parity with v2. _([enabling me to merge!](https://github.com/DiscordLuau/discord-luau/pull/12))_
 
 ## To-Do
-- API pass on the various methods the `Guild` class should contain, implementation of said methods too.
+- ~~API pass on the various methods the `Guild` class should contain, implementation of said methods too.~~
 - API pass on the various methods the `Member` class should contain, implementation of said methods too.
 - API pass on the various methods the `Role` class should contain, implementation of said methods too.
 - API pass on the various methods the `Message` class should contain, implementation of said methods too.
