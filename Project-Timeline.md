@@ -3,7 +3,7 @@ A simple timeline because I need to have a single source of truth for what i'm c
 
 ## To-Do
 - ~~API pass on the various methods the `Guild` class should contain, implementation of said methods too.~~
-- API pass on the various methods the `Member` class should contain, implementation of said methods too.
+- ~~API pass on the various methods the `Member` class should contain, implementation of said methods too.~~
 - API pass on the various methods the `Role` class should contain, implementation of said methods too.
 - API pass on the various methods the `Message` class should contain, implementation of said methods too.
 - API pass on the various methods the `Thread` class should contain, implementation of said methods too.
