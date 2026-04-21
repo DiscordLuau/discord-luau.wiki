@@ -2,17 +2,17 @@ This page is used to keep track of my own progress, please ignore :smile:
 
 ### Changes to do ASAP
 
-- [ ] **#1 - `PIN_MESSAGES` permission (`1 << 51`) missing from bitflags**
+- [x] **#1 - `PIN_MESSAGES` permission (`1 << 51`) missing from bitflags**
   Active since Jan 12, 2026. Bots calling pin/unpin without this explicit permission receive a 403. The bitflag doesn't exist in the library so bots can't even request it.
   `MANAGE_MESSAGES` no longer grants pin/unpin.
 
-- [ ] **#2 - `BYPASS_SLOWMODE` permission (`1 << 52`) missing from bitflags**
+- [x] **#2 - `BYPASS_SLOWMODE` permission (`1 << 52`) missing from bitflags**
   Active since Feb 23, 2026. New permission split from `MANAGE_MESSAGES`, `MANAGE_CHANNEL`, and `MANAGE_THREADS`. Entirely absent from the permission builder.
 
-- [ ] **#3 - `CREATE_GUILD_EXPRESSIONS` (`1 << 43`) and `CREATE_EVENTS` (`1 << 44`) now require explicit bot permission**
+- [x] **#3 - `CREATE_GUILD_EXPRESSIONS` (`1 << 43`) and `CREATE_EVENTS` (`1 << 44`) now require explicit bot permission**
   Active since Feb 23, 2026. Bots creating emoji, stickers, or scheduled events without these explicit permissions now receive 403s. Both are missing from the permission builder.
 
-- [ ] **#4 - Paginated pin endpoints - library uses deprecated routes**
+- [x] **#4 - Paginated pin endpoints - library uses deprecated routes**
   Old routes deprecated June 25, 2025. Migrate before Discord removes them:
   - `GET /channels/{id}/pins` → `GET /channels/{id}/messages/pins`
   - `PUT /channels/{id}/pins/{message.id}` → `PUT /channels/{id}/messages/pins/{message.id}`
