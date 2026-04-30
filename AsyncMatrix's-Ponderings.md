@@ -27,7 +27,7 @@ This page is used to keep track of my own progress, please ignore :smile:
 - [x] **#7 - `attachment_size_limit` missing from interaction payload types**
   Active since April 2025. Interaction payloads include `attachment_size_limit` (varies by guild boost/Nitro). Missing from the interaction type definitions.
 
-- [ ] **#8 - `message_snapshots` / message forwarding not implemented**
+- [x] **#8 - `message_snapshots` / message forwarding not implemented**
   Forwarded messages arrive with a `message_snapshots` array that the library doesn't parse - bots silently lose all forwarded content. `message_reference.type = FORWARD` also unhandled.
   As of April 14, 2026: forwarding without message content access returns error `160014`.
   > `TODO` comment exists at `packages/classes/src/message/message.luau:701`
