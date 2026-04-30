@@ -18,7 +18,7 @@ This page is used to keep track of my own progress, please ignore :smile:
   - `PUT /channels/{id}/pins/{message.id}` → `PUT /channels/{id}/messages/pins/{message.id}`
   - `DELETE /channels/{id}/pins/{message.id}` → `DELETE /channels/{id}/messages/pins/{message.id}`
 
-- [ ] **#5 - `Request Guild Members` rate limit not handled**
+- [x] **#5 - `Request Guild Members` rate limit not handled**
   Active since Oct 1, 2025. Requesting all members (`limit: 0`, empty `query`) is rate-limited to 1 request per guild per bot every 30 seconds. Exceeding it returns a `RATE_LIMITED` gateway event which the library silently ignores.
 
 - [ ] **#6 - Community invites response format changed**
