@@ -21,10 +21,10 @@ This page is used to keep track of my own progress, please ignore :smile:
 - [x] **#5 - `Request Guild Members` rate limit not handled**
   Active since Oct 1, 2025. Requesting all members (`limit: 0`, empty `query`) is rate-limited to 1 request per guild per bot every 30 seconds. Exceeding it returns a `RATE_LIMITED` gateway event which the library silently ignores.
 
-- [ ] **#6 - Community invites response format changed**
+- [x] **#6 - Community invites response format changed**
   Active since Feb 5, 2026. `Get Channel Invites` now returns partial role objects - code reading role fields beyond `id`, `name`, `position`, `color`, `colors`, `icon`, `unicode_emoji` will get `nil`. Types need updating.
 
-- [ ] **#7 - `attachment_size_limit` missing from interaction payload types**
+- [x] **#7 - `attachment_size_limit` missing from interaction payload types**
   Active since April 2025. Interaction payloads include `attachment_size_limit` (varies by guild boost/Nitro). Missing from the interaction type definitions.
 
 - [ ] **#8 - `message_snapshots` / message forwarding not implemented**
