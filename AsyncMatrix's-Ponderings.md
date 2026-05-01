@@ -34,7 +34,7 @@ This page is used to keep track of my own progress, please ignore :smile:
 
 ### Important changes
 
-- [ ] **#9 - ~38 gateway events defined but never dispatched by the Bot class**
+- [x] **#9 - ~38 gateway events defined but never dispatched by the Bot class**
   The single biggest usability gap. Bots cannot subscribe to any of the following through the public API:
   - Reactions: `MessageReactionAdd`, `MessageReactionRemove`, `MessageReactionRemoveAll`, `MessageReactionRemoveEmoji`
   - Threads: `ThreadCreate`, `ThreadUpdate`, `ThreadDelete`, `ThreadListSync`, `ThreadMemberUpdate`, `ThreadMembersUpdate`
@@ -48,11 +48,11 @@ This page is used to keep track of my own progress, please ignore :smile:
   - Auto-Mod: `AutoModerationRuleCreate`, `AutoModerationRuleUpdate`, `AutoModerationRuleDelete`, `AutoModerationActionExecution`
   - Commands: `ApplicationCommandPermissionsUpdate`
 
-- [ ] **#10 - Role `colors` field missing (gradient roles)**
+- [x] **#10 - Role `colors` field missing (gradient roles)**
   Gradient roles are widely used. Missing `colors` array field on the role object and class means incomplete data for any guild using them. `color` is deprecated upstream; `colors` is the replacement.
   `ENHANCED_ROLE_COLORS` guild feature flag also missing from the guild features type union.
 
-- [ ] **#11 - User `primary_guild` field missing (guild tags)**
+- [x] **#11 - User `primary_guild` field missing (guild tags)**
   New `primary_guild` field on user objects (1–4 character badge). Missing from the user class and API types.
 
 - [ ] **#12 - Search Guild Messages endpoint not implemented**
