@@ -121,26 +121,23 @@ This page is used to keep track of my own progress, please ignore :smile:
 
   `ActionRow + TextInput` deprecated in favour of `Label` for accessibility.
 
-- [ ] **#19 - New community invite endpoints not implemented**
+- [x] **#19 - New community invite endpoints not implemented**
   Added January 13, 2026. Only relevant for invite-gating / community bots.
   - `GET /channels/{id}/invites/target-users` - get allowed users
   - `PATCH /channels/{id}/invites/target-users` - update allowed users
   - `GET /channels/{id}/invites/target-users/job-status` - check CSV processing status
   - `Create Channel Invite` gained `target_users_file` (CSV) and `role_ids` parameters
 
-- [ ] **#20 - SKU / Subscription endpoints missing**
+- [x] **#20 - SKU / Subscription endpoints missing**
   `Entitlement` object and events already exist in the library. Missing:
   - `GET /applications/{id}/skus`
   - Subscription management endpoints
   Only relevant for monetized apps.
 
-- [ ] **#21 - Server-side message moderation endpoints**
-  Added February 20, 2026. Two endpoints for modifying application-scoped moderation metadata on game DMs and lobby messages. Discord Social SDK integration - very niche for this library's use case.
-
-- [ ] **#22 - Slack/GitHub webhook execution not implemented**
+- [x] **#22 - Slack/GitHub webhook execution not implemented**
   Endpoint URLs declared in the endpoint enum but no implementation functions in `webhook.luau`. Low demand but easy win.
 
-- [ ] **#23 - Remove dead Guild Create endpoint**
+- [x] **#23 - Remove dead Guild Create endpoint**
   `POST /guilds` was removed July 28, 2025. The endpoint is still in the library - it will 403 if called. Cleanup only.
 
 ---
