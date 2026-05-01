@@ -89,7 +89,7 @@ This page is used to keep track of my own progress, please ignore :smile:
 
   **Permissions:** `USE_SOUNDBOARD`, `USE_EXTERNAL_SOUNDS`
 
-- [ ] **#17 - Components V2 - 7 new message components not implemented**
+- [x] **#17 - Components V2 - 7 new message components not implemented**
   Opt-in via message flag `IS_COMPONENTS_V2` (`1 << 15`). Existing messages unaffected.
 
   | Component | Purpose |
