@@ -71,7 +71,7 @@ This page is used to keep track of my own progress, please ignore :smile:
 
 ### Trivial changes
 
-- [ ] **#16 - Soundboard - entire feature area absent**
+- [x] **#16 - Soundboard - entire feature area absent**
   7 REST endpoints, 5 gateway events, new types, and 2 new permissions. All missing.
 
   **Endpoints:**
