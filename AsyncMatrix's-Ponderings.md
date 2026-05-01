@@ -105,7 +105,7 @@ This page is used to keep track of my own progress, please ignore :smile:
   When flag is set: `content`, `embeds`, `poll`, `stickers` all disabled. Max 40 total components.
   No builders or API types exist for any of these.
 
-- [ ] **#18 - New modal components not implemented**
+- [x] **#18 - New modal components not implemented**
   All modal-only. ActionRow + TextInput still works for now.
 
   | Component | Added | Notes |
