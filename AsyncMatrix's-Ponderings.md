@@ -55,18 +55,18 @@ This page is used to keep track of my own progress, please ignore :smile:
 - [x] **#11 - User `primary_guild` field missing (guild tags)**
   New `primary_guild` field on user objects (1–4 character badge). Missing from the user class and API types.
 
-- [ ] **#12 - Search Guild Messages endpoint not implemented**
+- [x] **#12 - Search Guild Messages endpoint not implemented**
   Added March 19, 2026. `GET /guilds/{guild.id}/messages/search`
   Filters: content, author, channel, mentions, attachments, embeds. Sort by timestamp or relevance.
   Requires `READ_MESSAGE_HISTORY` + `MESSAGE_CONTENT` privileged intent. Error code `110000` for index-not-ready.
 
-- [ ] **#13 - Get Guild Role Member Counts endpoint not implemented**
+- [x] **#13 - Get Guild Role Member Counts endpoint not implemented**
   Added December 9, 2025. Simple endpoint - returns member count per role for a guild.
 
-- [ ] **#14 - Modify Current Member missing `banner`, `avatar`, `bio` fields**
+- [x] **#14 - Modify Current Member missing `banner`, `avatar`, `bio` fields**
   Added September 10, 2025. `PATCH /guilds/{guild.id}/members/@me` now accepts these three fields. Missing from the REST type for `ModifyCurrentMember`.
 
-- [ ] **#15 - Context menu command limit not updated (5 → 15 per type)**
+- [x] **#15 - Context menu command limit not updated (5 → 15 per type)**
   Limit for User Commands and Message Commands increased from 5 to 15 per application per type (March 3, 2026). Any validation enforcing the old limit of 5 needs updating.
 
 ### Trivial changes
